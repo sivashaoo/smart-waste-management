@@ -6,6 +6,25 @@ An ESP32 opens a lightweight model bin when an infrared sensor detects a hand. A
 
 ![Smart bin wiring with ultrasonic and infrared sensors, servo, OLED and alerts](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Classic ESP32 DevKit | Controller |
+| 1 | HC-SR04 | Fill-height measurement |
+| 1 | Active-LOW IR proximity module, 3.3 V compatible | Hand detection |
+| 1 | SSD1306 128×64 I²C OLED | Fill display; optional at runtime |
+| 1 | SG90 servo compatible with 3.3 V signal | Lightweight lid model |
+| 1 | External regulated 5 V supply rated for servo peak current | Separate servo power |
+| 1 | Red LED | Collection alert |
+| 1 | 330 Ω resistor | LED current limit |
+| 2 | 10 kΩ resistors | ECHO divider and buzzer pull-down |
+| 1 | 15 kΩ resistor | ECHO divider |
+| 1 | 3.3 V active-HIGH buzzer module with driver | Audio alert |
+| 1 | Lightweight model bin and lid | Supervised demonstration |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Run the project
 
 1. Wire the circuit with power off. Fit the ECHO divider and use separate servo power. Leave the servo horn disconnected for the first test.
